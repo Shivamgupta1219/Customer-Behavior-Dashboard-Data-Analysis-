@@ -1,0 +1,14 @@
+{
+  "name": "customer-dashboard",
+  "version": "1.0.0",
+  "description": "Customer Shopping Behavior Dashboard using Streamlit",
+  "main": "app.py",
+  "scripts": {
+    "start": "streamlit run app.py"
+  },
+  "author": "Shivam Gupta, Udai Singh, Umang Chaudhary",
+  "license": "MIT"
+}
+
+
+# pip install -r requirements.txt
